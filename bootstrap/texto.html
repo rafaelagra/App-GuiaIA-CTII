@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia IA - Texto</title>
+
+    <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+    />
+    <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+</head>
+
+<body class="bg-light">
+    <!--repeti a mesma navbar do index.html. Numa MPA cada página precisa da sua
+        própria cópia do menu-->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html"
+               ><i class="bi bi-robot"></i> Guia IA</a
+            >
+            <button 
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav"
+            >
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                     <!--active deixa o link "Texto" destacado, mostrando em que página o usuário está. aria-current="page" avisa a mesma coisa para leitores de tela--> 
+                      <a class="nav-link active" aria-current="page" href="texto.html">Texto</a> 
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="codigo.html">Código</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="sobre.html">Sobre</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container py-4 mt-5">
+        <h1 class="text-center mb-1">Ferramentas de Texto</h1>
+        <p class="text-center text-muted mb-4">
+            IAs para escrever, pesquisar, estudar e tirar dúvidas
+        </p>
+
+        <!--mesma prateleira do index, mas só com as ferramentas da categoria Texto-->
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+            <div class="col">
+                <a
+                   class="card h-100 text-decoration-none text-dark text-center"
+                   href="chatgpt.html"
+                >
+                <div class="card-body">
+                    <i class="bi bi-chat-dots display-4 text-primary"></i>
+                    <h5 class="card-title mt-3">ChatGPT</h5>
+                    <p class="card-text text-muted mb-2">OpenAI</p>
+                    <span class="badge text-bg-primary">Texto</span>
+                </div>
+               </a>
+            </div>
+
+            <div class="col">
+                <a
+                class="card h-100 text-decoration-none text-dark text-center"
+                href="gemini.html"
+                >
+                 <div class="card-body">
+                    <i class="bi bi-stars display-4 text-primary"></i>
+                    <h5 class="card-title mt-3">Gemini</h5>
+                    <p class="card-text text-muted mb-2">Google</p>
+                    <span class="badge text-bg-primary">Texto</span>
+                 </div>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"
+    ></script>
+</body>
+</html>
