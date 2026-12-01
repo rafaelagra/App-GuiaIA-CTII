@@ -1,0 +1,103 @@
+{
+  "ferramentas": [
+    {
+      "id": 1,
+      "nome": "ChatGPT",
+      "empresa": "OpenAI",
+      "categoria": "Texto",
+      "icone": "bi-chat-dots",
+      "descricao": "Assistente de inteligência artificial que conversa com o usuário, responde perguntas, explica assuntos, resume documentos e ajuda na escrita.",
+      "melhorPara": "pesquisas, produção de textos, tirar dúvidas e organizar ideias.",
+      "gratuito": true,
+      "site": "https://chatgpt.com/"
+    },
+    {
+      "id": 2,
+      "nome": "Gemini",
+      "empresa": "Google",
+      "categoria": "Texto",
+      "icone": "bi-stars",
+      "descricao": "Assistente de inteligência artificial do Google que interpreta perguntas, analisa informações e trabalha com diferentes tipos de conteúdo, como textos e imagens.",
+      "melhorPara": "estudos, pesquisas e explicações de conteúdos.",
+      "gratuito": true,
+      "site": "https://gemini.google.com/"
+    },
+    {
+      "id": 3,
+      "nome": "NotebookLM",
+      "empresa": "Google",
+      "categoria": "Texto",
+      "icone": "bi-journal-text",
+      "descricao": "Assistente de estudos do Google que trabalha em cima dos documentos que o usuário envia, criando resumos, respondendo perguntas e montando materiais de revisão.",
+      "melhorPara": "estudar a partir de apostilas, PDFs e anotações próprias.",
+      "gratuito": true,
+      "site": "https://notebooklm.google.com/"
+    },
+    {
+      "id": 4,
+      "nome": "GitHub Copilot",
+      "empresa": "GitHub",
+      "categoria": "Código",
+      "icone": "bi-github",
+      "descricao": "Ferramenta de inteligência artificial para programação, que sugere códigos, completa linhas, explica trechos e ajuda a encontrar erros.",
+      "melhorPara": "escrever código, aprender programação e identificar erros.",
+      "gratuito": true,
+      "site": "https://github.com/features/copilot"
+    },
+    {
+      "id": 5,
+      "nome": "Claude",
+      "empresa": "Anthropic",
+      "categoria": "Código",
+      "icone": "bi-terminal",
+      "descricao": "Assistente de inteligência artificial da Anthropic que compreende instruções, analisa documentos, explica conceitos e ajuda a escrever e revisar código.",
+      "melhorPara": "programação, análise de documentos e explicações detalhadas.",
+      "gratuito": true,
+      "site": "https://claude.ai/"
+    },
+    {
+      "id": 6,
+      "nome": "Lovable",
+      "empresa": "Lovable",
+      "categoria": "Código",
+      "icone": "bi-magic",
+      "descricao": "Plataforma que cria sites e aplicativos a partir de uma descrição em texto, gerando o código e uma versão para testar no navegador.",
+      "melhorPara": "criar protótipos de sites e apps rapidamente.",
+      "gratuito": true,
+      "site": "https://lovable.dev/"
+    },
+    {
+      "id": 7,
+      "nome": "Canva",
+      "empresa": "Canva",
+      "categoria": "Imagem",
+      "icone": "bi-palette",
+      "descricao": "Ferramenta de design com recursos de inteligência artificial para gerar imagens, editar fotos e montar artes, apresentações e posts.",
+      "melhorPara": "criar artes, apresentações e posts para redes sociais.",
+      "gratuito": true,
+      "site": "https://www.canva.com/"
+    },
+    {
+      "id": 8,
+      "nome": "Microsoft Designer",
+      "empresa": "Microsoft",
+      "categoria": "Imagem",
+      "icone": "bi-brush",
+      "descricao": "Ferramenta da Microsoft que gera imagens e designs a partir de uma descrição em texto e ajuda a editar fotos.",
+      "melhorPara": "gerar imagens e convites a partir de texto.",
+      "gratuito": true,
+      "site": "https://designer.microsoft.com/"
+    },
+    {
+      "id": 9,
+      "nome": "Leonardo.Ai",
+      "empresa": "Leonardo.Ai",
+      "categoria": "Imagem",
+      "icone": "bi-image",
+      "descricao": "Plataforma de geração de imagens por inteligência artificial, com vários estilos visuais e opções de edição.",
+      "melhorPara": "criar ilustrações e imagens artísticas.",
+      "gratuito": true,
+      "site": "https://leonardo.ai/"
+    }
+  ]
+}
