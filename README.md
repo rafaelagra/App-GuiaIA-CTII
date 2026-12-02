@@ -11,6 +11,21 @@ Projeto desenvolvido na disciplina **Programação para Dispositivos Móveis** d
 
 LINK_DO_VIDEO
 
+## 🌐 Acesse online (GitHub Pages)
+
+| Fase | Link |
+|------|------|
+| 1. Bootstrap | https://rafaelagra.github.io/App-GuiaIA-CTII/bootstrap/ |
+| 2. SPA | https://rafaelagra.github.io/App-GuiaIA-CTII/spa/ |
+| 3. Web Services | https://rafaelagra.github.io/App-GuiaIA-CTII/ws/ |
+| 4. PWA | https://rafaelagra.github.io/App-GuiaIA-CTII/pwa/ |
+
+> ⚠️ **Sobre as fases 3 e 4:** elas buscam os dados no json-server, que roda no próprio
+> computador (`http://localhost:3000`). Pelo link, o app abre normalmente, mas os cards só
+> aparecem se o json-server estiver ligado na máquina de quem está acessando (veja
+> "Como executar"). Sem ele, o app mostra o aviso "Não foi possível carregar as ferramentas".
+> As fases 1 e 2 funcionam direto pelo link.
+
 ## 📱 Funcionalidades
 
 - Lista das 9 ferramentas de IA em cards, com ícone, empresa e categoria
@@ -67,7 +82,7 @@ App-GuiaIA-CTII/
 ### Passo a passo
 1. Clone o repositório:
    ```bash
-   git clone https://github.com/SEU-USUARIO/App-GuiaIA-CTII.git
+   git clone https://github.com/rafaelagra/App-GuiaIA-CTII.git
    ```
 2. Abra a pasta do projeto no VS Code.
 3. **Fases 3 e 4:** ligue a API em um terminal, na pasta do projeto:
